@@ -1,5 +1,3 @@
 # Wiki Instructions
 
-This is a Wiki. Read and follow the general instructions in
-`C:\Users\Qlustrator\.copilot\instructions\homey-app.md` and
-`C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md` before making changes.
+This is a Wiki. Before making changes, follow `C:\Users\Qlustrator\.copilot\instructions\homey-wiki.md` for Wiki guidance, `C:\Users\Qlustrator\.copilot\instructions\homey-develop.md` for development and Homey testing, and `C:\Users\Qlustrator\.copilot\instructions\homey-app.md` for relevant app conventions.
